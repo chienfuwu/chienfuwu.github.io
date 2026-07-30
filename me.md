@@ -55,7 +55,7 @@ National Chung Hsing University, Taiwan
 
 ---
 ## Experience
-**Special Researcher**
+**Specific Researcher**
 Laboratory of Plant Pathology, Graduate School of Agriculture, Kyoto University, Japan
 2026.02 – present
 
