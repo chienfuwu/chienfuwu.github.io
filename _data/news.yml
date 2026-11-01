@@ -2,10 +2,12 @@
 # 格式：date, text, authors, link
 # 最新的放最上面
 
+- date: 2026-10-29
+  text: Article published in Veterinary Microbiology with Prof. O'Brien (TUAT)
+  link: https://doi.org/10.1016/j.vetmic.2026.111270
 - date: 2026-07-18~20
   text: II East Asia Plant Immunity Symposium, Hokkaido, Japan
   link: https://sites.google.com/view/ii-east-asia-pi-sympo/home
-
 - date: 2026-06-19
   text: Article published in Plant Disease
   link: https://apsjournals.apsnet.org/doi/10.1094/PDIS-06-25-1215-RE
