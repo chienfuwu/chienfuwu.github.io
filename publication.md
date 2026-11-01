@@ -10,9 +10,9 @@ description: "List of peer-reviewed journal articles, book chapters, invited tal
 
 #### 2026
 
-<p style="padding-left: 2em; text-indent: -2em;">13. Miyajima H, <strong><u>Wu CF</u></strong>, Miyamoto M, Kanemaru T, Itoh Y, Nagamine Y, Kojima A, Soga R, Sun Q, Katsuno Y, Moriyama H, Yukiko Sassa-O'Brien (Corresponding author). (2026). Pilot Assessment of Anti-Beak and Feather Disease Virus Antibody Titers in Psittacine Birds Using a Simplified Virus Purification Method for Hemagglutination Inhibition Assay. <em>J Vet Med Sci.</em> Accepted.</p> 
+<p style="padding-left: 2em; text-indent: -2em;">13. Miyajima H, <strong><u>Wu CF</u></strong>, Miyamoto M, Kanemaru T, Itoh Y, Nagamine Y, Kojima A, Soga R, Sun Q, Katsuno Y, Moriyama H, Yukiko Sassa-O'Brien. (2026). Pilot Assessment of Anti-Beak and Feather Disease Virus Antibody Titers in Psittacine Birds Using a Simplified Virus Purification Method for Hemagglutination Inhibition Assay. <em>J Vet Med Sci.</em> Accepted.</p> 
 
-<p style="padding-left: 2em; text-indent: -2em;">12. Nagamine S, Endo N, <strong><u>Wu CF</u></strong>, Fukushi H, Sassa-O'Brien Y (Corresponding author). (2026). Molecular Detection of <em>Waddlia chondrophila</em> in Aborted Bovine and Vaginal Mucus Samples in Japan. <em>Vet Microbiol.</em> Accepted.</p> 
+<p style="padding-left: 2em; text-indent: -2em;">12. Nagamine S, Endo N, <strong><u>Wu CF</u></strong>, Fukushi H, Sassa-O'Brien Y. (2026). Molecular Detection of <em>Waddlia chondrophila</em> in Aborted Bovine and Vaginal Mucus Samples in Japan. <em>Vet Microbiol.</em><a href="https://doi.org/10.1016/j.vetmic.2026.111270">DOI: 10.1016/j.vetmic.2026.111270</a></p> 
 
 <p style="padding-left: 2em; text-indent: -2em;">11. Shin-Yi Marzano, Connor Pedersen, Chenchen Feng, <strong><u>Chien-Fu Wu</u></strong>, Yi-Wen Tseng, David Adegoke. (2026). A Novel Naturally Occurring DNA Virus with Significant Potential for Controlling <em>Sclerotinia sclerotiorum</em>. <em>Plant Disease.</em> <a href="https://apsjournals.apsnet.org/doi/10.1094/PDIS-06-25-1215-RE">DOI: 10.1094/PDIS-06-25-1215-RE</a></p>
 
