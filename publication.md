@@ -10,7 +10,7 @@ description: "List of peer-reviewed journal articles, book chapters, invited tal
 
 #### 2026
 
-<p style="padding-left: 2em; text-indent: -2em;">13. Miyajima H, <strong><u>Wu CF</u></strong>, Miyamoto M, Kanemaru T, Itoh Y, Nagamine Y, Kojima A, Soga R, Sun Q, Katsuno Y, Moriyama H, Yukiko Sassa-O'Brien. (2026). Pilot Assessment of Anti-Beak and Feather Disease Virus Antibody Titers in Psittacine Birds Using a Simplified Virus Purification Method for Hemagglutination Inhibition Assay. <em>J Vet Med Sci.</em> Accepted.</p> 
+<p style="padding-left: 2em; text-indent: -2em;">13. Miyajima H, <strong><u>Wu CF</u></strong>, Miyamoto M, Kanemaru T, Itoh Y, Nagamine Y, Kojima A, Soga R, Sun Q, Katsuno Y, Moriyama H, Yukiko Sassa-O'Brien. (2026). Pilot Assessment of Anti-Beak and Feather Disease Virus Antibody Titers in Psittacine Birds Using a Simplified Virus Purification Method for Hemagglutination Inhibition Assay. <em>J Vet Med Sci.</em><a href="https://doi.org/10.1292/jvms.26-0529">DOI: 10.1292/jvms.26-0529</a></p> 
 
 <p style="padding-left: 2em; text-indent: -2em;">12. Nagamine S, Endo N, <strong><u>Wu CF</u></strong>, Fukushi H, Sassa-O'Brien Y. (2026). Molecular Detection of <em>Waddlia chondrophila</em> in Aborted Bovine and Vaginal Mucus Samples in Japan. <em>Vet Microbiol.</em><a href="https://doi.org/10.1016/j.vetmic.2026.111270">DOI: 10.1016/j.vetmic.2026.111270</a></p> 
 
