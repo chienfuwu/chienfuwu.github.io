@@ -2,32 +2,13 @@
 layout: page
 title: 
 permalink: /me/
-description: 
 ---
 
-<style>
-.profile-img {
-  border-radius: 70%;
-  float: right;
-  margin: 0 0 20px 30px;
-  width: 200px;
-  height: auto;
-}
-@media (max-width: 480px) {
-  .profile-img {
-    float: none;
-    display: block;
-    margin: 0 auto 20px auto;
-    width: 150px;
-  }
-}
-</style>
-<img src="/assets/img/profile.jpg" alt="Chien-Fu Wu" class="profile-img">
+<img src="/assets/img/profile.jpg" alt="Chien-Fu Wu" width="200" style="border-radius: 70%; float: right; margin: 0 0 20px 30px;">
 
 ## Chien-Fu Wu 吳建甫
 
-**Specific Researcher**<br>
-**Laboratory of Plant Pathology, Graduate School of Agriculture, Kyoto University**
+Special Researcher, Laboratory of Plant Pathology, Graduate School of Agriculture, Kyoto University
 
 <div style="margin: 10px 0 20px 0; font-size: 1.5rem;">
   <a href="https://scholar.google.com.tw/citations?user=bVZ3DOwAAAAJ&hl=zh-TW" title="Google Scholar" style="margin-right: 10px;">{% include icon.html id="googlescholar" title="Google Scholar" %}</a>
@@ -40,7 +21,9 @@ description:
 <div style="clear: both;"></div>
 
 ---
+
 ## Education
+
 **Ph.D.** in Bioproduction Science,
 Tokyo University of Agriculture and Technology, Japan
 2019.10 – 2022.09
@@ -54,8 +37,10 @@ National Chung Hsing University, Taiwan
 2012.09 – 2016.06
 
 ---
+
 ## Experience
-**Specific Researcher**
+
+**Special Researcher**
 Laboratory of Plant Pathology, Graduate School of Agriculture, Kyoto University, Japan
 2026.02 – present
 
@@ -68,11 +53,15 @@ Department of Plant Pathology, National Chung Hsing University, Taiwan
 2019.02 – 2019.09
 
 ---
+
 ## Awards & Fellowships
+
 - **2024** American Society of Virology Postdoctoral Scholar Travel Award
 - **2021–2022** Tokyo University of Agriculture and Technology FLOuRISH Fellowship (SPRING)
 
 ---
+
 ## Contact
+
 - chienfuwu[at]gmail.com
 - wu.chienfu.5w[at]kyoto-u.ac.jp
